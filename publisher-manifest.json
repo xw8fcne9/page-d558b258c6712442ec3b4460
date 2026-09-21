@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "37b42dbde8b821558f747007",
+  "owner": "xw8fcne9",
+  "repo": "page-d558b258c6712442ec3b4460",
+  "title": "一枝红杏",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d558b258c6712442ec3b4460",
+      "a": "一枝红杏",
+      "b": "2027最新官网",
+      "entity": "一枝红杏",
+      "brand": "一枝红杏",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3e13214e57c3df7150869bbc7ce481c84f49514e553ba25e5f3f425ae4d7240d",
+      "content": {
+        "primary_entity": "一枝红杏",
+        "keyword1": "一枝红杏",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "先确认手头设备数量与常用系统，再选对应客户端。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐并按客户端配置订阅，保持顺畅连接。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_DESCRIPTION": "，面向需要访问海外网络资源的用户提供多档订阅套餐，按流量、设备数与线路类型区分，覆盖基础浏览、流媒体播放到团队协作场景，并搭配常见系统的客户端配置说明，便于按设备情况选择。",
+          "AI_FEATURES_INTRO": "围绕套餐用量、设备数量与订阅周期做具体区分，方便快速匹配。",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 与 3 台设备，适合单人日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线游戏加速与全节点解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，提供 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按线路进阶",
+          "AI_FEATURE_TITLE_3": "按团队扩容",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端订阅配置的基础流程。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "一枝红杏提供基础版、旗舰版、团队版三档订阅，按每月流量、同时在线设备数与线路类型区分，用户可依使用场景选择，再在常用客户端中导入订阅配置。",
+          "AI_HERO_SUBTITLE": "按流量与设备选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "按设备数量匹配对应版本",
+          "AI_HIGHLIGHT_3": "年付方案降低长期使用成本",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备并支持定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按每月流量需求与同时在线设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_2": "确认设备系统与数量在所选套餐支持范围内，再准备对应客户端。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "参考所用客户端自带的订阅导入说明，填入订阅信息并保存配置。",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "一枝红杏订阅选择",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备同时在线，适合手机、平板或轻量办公等少量设备使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备同时在线，团队版支持 20 台设备，适合家庭多设备或小型团队使用。",
+          "AI_FAQ_ANSWER_3": "基础版、旗舰版和团队版的月付价格分别为 ¥15/月、¥35/月、¥85/月，按年付更划算，可选 ¥150/年、¥350/年、¥850/年。",
+          "AI_FAQ_ANSWER_4": "在所选客户端中导入订阅链接，按客户端文档完成配置，然后根据设备类型选择对应节点并连接。",
+          "AI_FAQ_ANSWER_5": "旗舰版搭载 IPLC 专线并对游戏加速做了优化，适合对延迟和稳定性有较高要求的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些设备使用？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何选择？",
+          "AI_FAQ_QUESTION_3": "不同套餐的价格和计费周期是怎样的？",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_5": "游戏加速推荐哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bmzee.cn",
+    "host": "bmzee.cn"
+  },
+  "file_hashes": {
+    "index.html": "b6f83445153f4738bc7fb9bff645f88fe04abf930c1578e6669614b39ebf7439",
+    "sitemap.xml": "63871c56ae8b49f0032bb78684d331533eb353eb9f1941cd1ba3aed39b8f1d7a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9dff3918618a2e2f6362127d939c1fce55a365be5bdbeef856b6612b5e7fa985",
+    "robots.txt": "b67dd6bb19cee3a509f9b76dec7ffed33863e4af637696b46ccc6f8ccf8c2494",
+    "4464e34ec55a5936021ccab4dcd247a7.txt": "df8a1780c48d3c55e6e69e6766ccbdd42b923350fc0acf4620b8657442fa19e0"
+  },
+  "revision": "b35b7175a70cefd3b82f07eae4e9f45e0f026839cc9c8ab6ed2c84150190ff1b"
+}
